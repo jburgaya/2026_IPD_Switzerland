@@ -1,7 +1,5 @@
 # Persistence strategies of invasive _Streptococcus pneumoniae_ lineages in Switzerland after pneumococcal conjugate vaccines introduction, 2002-2024
 
-**ADD abstract**
-
 ## Input data
 ### Metadata
 Available on [Zenodo](https://zenodo.org/records/24750007) doi: 10.5281/zenodo.24750007
