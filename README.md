@@ -4,7 +4,7 @@
 
 ## Input data
 ### Metadata
-Available on [10.5281/zenodo.24750007](Zenodo)
+Available on [Zenodo](10.5281/zenodo.24750007)
 
 ### Genomic Data
 The microbial genomic data used in this study can be accessed in **ADD BioProject ID**
