@@ -9,7 +9,7 @@ suppressPackageStartupMessages({ library(ape); library(cluster); library(paralle
 
 P <- list(kmax = 10, minsize = 2, tol = 0.02,      # clades: k <= 10, >= 2 tips, k tolerance
           subkmax = 6, subminsize = 3,             # subclades: k <= 6, >= 3 tips
-          width = 183, height = 140,               # figure, mm (Nature double column)
+          width = 183, height = 140,               # figure, mm
           tree = "gubbins.final_tree.tre", aln = "gubbins.filtered_polymorphic_sites.fasta")
 args <- commandArgs(TRUE)
 arg  <- function(k, default) { i <- match(paste0("--", k), args); if (is.na(i)) default else args[i + 1] }
